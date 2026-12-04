@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-03T21:34:22+00:00",
+ "fetched_at_utc": "2026-12-04T11:04:11+00:00",
  "status": {
   "prices": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "fred:CPIAUCSL": {
    "ok": true,
-   "note": ""
+   "note": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average (CPIAUCSL) | "
   },
   "fred:CPILFESL": {
    "ok": true,

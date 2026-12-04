@@ -33,7 +33,7 @@
  },
  "CPIAUCSL": {
   "ko": "소비자물가지수(CPI)",
-  "fred_title": ""
+  "fred_title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average (CPIAUCSL) | FRED | St. Louis Fed"
  },
  "CPILFESL": {
   "ko": "근원 CPI",
