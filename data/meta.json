@@ -1,9 +1,9 @@
 {
- "fetched_at_utc": "2026-12-05T03:39:30+00:00",
+ "fetched_at_utc": "2026-12-08T07:43:34+00:00",
  "status": {
   "prices": {
    "ok": true,
-   "note": "2244 rows, last 2026-12-04; retried ['NVDA']; still empty []"
+   "note": "2245 rows, last 2026-12-07; retried []; still empty []"
   },
   "fred:DGS10": {
    "ok": true,
